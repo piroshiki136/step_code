@@ -1,0 +1,27 @@
+# Local tooling
+.codex
+.DS_Store
+*:Zone.Identifier
+
+# Python cache / test artifacts
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+
+# Virtual environments
+**/.venv/
+**/venv/
+**/env/
+senior_pygame_exercises-ideas/bin/
+senior_pygame_exercises-ideas/include/
+senior_pygame_exercises-ideas/lib/
+senior_pygame_exercises-ideas/lib64
+senior_pygame_exercises-ideas/pyvenv.cfg
+senior_pygame_exercises-ideas/.lock
+senior_pygame_exercises-ideas/CACHEDIR.TAG
+
+# Packaging artifacts
+**/build/
+**/dist/
+**/*.egg-info/

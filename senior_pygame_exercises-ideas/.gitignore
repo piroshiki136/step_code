@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environment files
+bin/
+include/
+lib/
+lib64
+pyvenv.cfg
+.lock
+CACHEDIR.TAG
